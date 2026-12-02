@@ -1329,7 +1329,7 @@
   <joint name="wheel_RF_Joint" type="continuous">
     <parent link="astribot_torso_base"/>
     <child link="wheel_RF_Link"/>
-    <origin xyz="0.21634675 -0.21634675 -0.015" rpy="2.35619 -1.5708 0"/>
+    <origin xyz="0.21634675 -0.21634675 0.02" rpy="2.35619 -1.5708 0"/>
     <axis xyz="0 0 1"/>
     <!-- continuous joint: no position limits, only effort/velocity -->
     <limit effort="9.0" velocity="20.0"/>
@@ -1360,7 +1360,7 @@
   <joint name="wheel_LF_Joint" type="continuous">
     <parent link="astribot_torso_base"/>
     <child link="wheel_LF_Link"/>
-    <origin xyz="0.21634675 0.21634675 -0.015" rpy="-2.35619 -1.5708 0"/>
+    <origin xyz="0.21634675 0.21634675 0.02" rpy="-2.35619 -1.5708 0"/>
     <axis xyz="0 0 1"/>
     <!-- continuous joint: no position limits, only effort/velocity -->
     <limit effort="9.0" velocity="20.0"/>
@@ -1391,7 +1391,7 @@
   <joint name="wheel_RR_Joint" type="continuous">
     <parent link="astribot_torso_base"/>
     <child link="wheel_RR_Link"/>
-    <origin xyz="-0.21634675 -0.21134675 -0.015" rpy="0.785398 -1.5708 0"/>
+    <origin xyz="-0.21634675 -0.21134675 0.02" rpy="0.785398 -1.5708 0"/>
     <axis xyz="0 0 1"/>
     <!-- continuous joint: no position limits, only effort/velocity -->
     <limit effort="9.0" velocity="20.0"/>
@@ -1422,7 +1422,7 @@
   <joint name="wheel_LR_Joint" type="continuous">
     <parent link="astribot_torso_base"/>
     <child link="wheel_LR_Link"/>
-    <origin xyz="-0.21634675 0.21134675 -0.015" rpy="-0.785398 -1.5708 0"/>
+    <origin xyz="-0.21634675 0.21134675 0.02" rpy="-0.785398 -1.5708 0"/>
     <axis xyz="0 0 1"/>
     <!-- continuous joint: no position limits, only effort/velocity -->
     <limit effort="9.0" velocity="20.0"/>

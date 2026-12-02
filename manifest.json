@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "status": "release_ready",
-  "version": "v2.1.2",
+  "version": "v3.0.0",
   "release_scope": "model_assets",
   "host_validation": "not_in_scope",
   "robots": [
@@ -2636,13 +2636,13 @@
     },
     {
       "path": "astribot_t1/model/mjcf/robot/kinematic.xml",
-      "size": 67864,
-      "sha256": "e930fbeaee4ef7af4edd799f3e1d32e4c5d9d229c36e88662701daf816bf9b7f"
+      "size": 68327,
+      "sha256": "73d8316541d57ec383502d4d3d3455deea6492dc094cf456864f5c8a898b8b9e"
     },
     {
       "path": "astribot_t1/model/mjcf/robot/kinematic_visual.xml",
-      "size": 30000,
-      "sha256": "00841210d7a84995ab57b4e5b55dd5d46708c146bd5f2f496f3cb89e3cf4b188"
+      "size": 30463,
+      "sha256": "e98e17206fa9c6350cc168f7bb37eaa831121a5f64a074f23ced8ef884585365"
     },
     {
       "path": "astribot_t1/model/mjcf/robot/sensors/chassis_rear_d405.xml",
@@ -2676,13 +2676,13 @@
     },
     {
       "path": "astribot_t1/model/mjcf/robot/t1.xml",
-      "size": 1001,
-      "sha256": "40fdc04a73018a87ce4ba99b58dc603a4b4d1421bee0e498ca5846fdc9871520"
+      "size": 986,
+      "sha256": "580a6f4d5dbe22ca8aa0adb942243b40347efbe72c4108c2f3d5e5327b7a9dbd"
     },
     {
       "path": "astribot_t1/model/mjcf/robot/t1_kinematic.xml",
-      "size": 1318,
-      "sha256": "5b3f119a2a304cc04d5fd2a5993d3b5a49e4a92765991fabd2a81cd6b34c3b8a"
+      "size": 1303,
+      "sha256": "c810cd81ee56b42847aff9b20efd6d16b1fac24822d62b6c6bf8db42fec681cd"
     },
     {
       "path": "astribot_t1/model/sdf/astribot_head.sdf",
@@ -2696,8 +2696,8 @@
     },
     {
       "path": "astribot_t1/model/sdf/astribot_whole_body.sdf",
-      "size": 62098,
-      "sha256": "cc55373a18189562067f7de43ed0ce3221c3331750ef968ce2235eeb1023c123"
+      "size": 62090,
+      "sha256": "ea10d06c4c44348d52f370071bd326cc4cb541678992623747ea44e3aeccb257"
     },
     {
       "path": "astribot_t1/model/urdf/astribot_arm_left.urdf",
@@ -2711,8 +2711,8 @@
     },
     {
       "path": "astribot_t1/model/urdf/astribot_chassis.urdf",
-      "size": 4740,
-      "sha256": "59948ba2b6cc821a1780cae70506f8ac1f79d36516063d168dc20707c166f2d6"
+      "size": 4732,
+      "sha256": "93847540c9958f2d3c2f608a636c3bb63a8ece0cbc27c3a626df1877818987d5"
     },
     {
       "path": "astribot_t1/model/urdf/astribot_head.urdf",
@@ -2726,8 +2726,8 @@
     },
     {
       "path": "astribot_t1/model/urdf/astribot_whole_body.urdf",
-      "size": 45520,
-      "sha256": "f5693cc71de827cdd44a0b059f91526cf732bf7f2cba9eb6a9c3a99c72bd7274"
+      "size": 45512,
+      "sha256": "f7ec20559f85b464f2837179ec6a2830012c5d95601acd5636d95f42165b4afe"
     }
   ]
 }

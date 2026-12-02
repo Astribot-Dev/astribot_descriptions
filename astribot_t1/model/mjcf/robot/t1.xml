@@ -2,17 +2,18 @@
 <mujoco model="astribot_t1">
     <compiler angle="radian" meshdir="../../mesh" />
     <option impratio="100" integrator="implicit" timestep="0.005" viscosity="0.1" gravity="0 0 -9.81" />
+    <custom>
+        <numeric name="astribot_camera_mount_roll.left_wrist_rgbd" data="0" />
+        <numeric name="astribot_camera_mount_roll.right_wrist_rgbd" data="0" />
+    </custom>
     <include file="assets.xml" />
     <worldbody>
         <body name="chassis_base" pos="0 0 0" euler="0 0 0">
             <freejoint name="chassis_free" />
-            <site name="astribot_chassis_imu_site" pos="0.175 0.085 0.01" />
-            <!-- SDK chassis frame; the physical torso is welded at z=56.2 mm. -->
-            <body name="physical_torso_base" pos="0 0 0.0562">
+            <!-- URDF torso frame at its fixed offset from the chassis frame. -->
+            <body name="astribot_torso_base" pos="0 0 0.0562">
                 <include file="kinematic.xml" />
             </body>
-            <include file="sensors/lidar_mid360_front.xml" />
-            <include file="sensors/chassis_rear_d405.xml" />
         </body>
     </worldbody>
     <include file="sensors/imu_front.xml" />

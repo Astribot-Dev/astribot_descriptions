@@ -24,6 +24,17 @@ Keep using the same dynamic or kinematic model entry. For both wrists, reload th
 
 The chassis IMU site, front lidar and rear camera now reference `chassis_base` directly. A transform previously measured relative to `physical_torso_base` is no longer the transform to use relative to `chassis_base`. Check transforms using the published entry point with your own application. To reproduce observations made with the previous calibration, pin `v2.1.1`.
 
+## Upgrading T1 frame lookups from v2.1.2 to v3.0.0
+
+| If your application uses | Change for v3.0.0 |
+|---|---|
+| The MJCF body `physical_torso_base` | Look up `astribot_torso_base`. This torso frame sits 56.2 mm above `chassis_base`. |
+| `astribot_arm_left_tool_link` or `astribot_arm_right_tool_link` for a gripper mount pose | Use `astribot_gripper_left_mount` or `astribot_gripper_right_mount`. The `astribot_arm_*_tool_link` bodies now identify the corresponding URDF tool frames. |
+| An application override for the chassis IMU, front lidar or rear depth camera | Recompute the transform from the model. Their parent is `astribot_torso_base` and their default positions sit 56.2 mm higher than in v2.1.2. |
+| A chassis or whole-body URDF, or the whole-body SDF, to place the T1 wheels | Read the four wheel joint origins again. Each now uses +20 mm along torso Z, up 35 mm from v2.1.2. Recheck any wheel-height override against the model. |
+
+Both `t1.xml` and `t1_kinematic.xml` expose these frames. Look up objects by name when changing versions. The wrist RGB-D cameras retain their v2.1.2 calibration and now expose `astribot_camera_mount_roll.left_wrist_rgbd` and `astribot_camera_mount_roll.right_wrist_rgbd`, both zero. To reproduce the previous transforms, pin the `v2.1.2` tag together with its LFS objects.
+
 ## Upgrade and rollback
 
 Keep the previous application version, model tag, environment and local modifications available while testing a new combination. Test in a separate checkout so the existing installation remains recoverable.

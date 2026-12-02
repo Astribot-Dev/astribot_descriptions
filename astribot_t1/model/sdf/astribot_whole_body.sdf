@@ -1854,7 +1854,7 @@
       </axis>
     </joint>
     <joint name="wheel_RF_Joint" type="continuous">
-      <pose relative_to="astribot_torso_base">0.21634675 -0.21634675 -0.015 2.35619 -1.5708 0</pose>
+      <pose relative_to="astribot_torso_base">0.21634675 -0.21634675 0.02 2.35619 -1.5708 0</pose>
       <parent>astribot_torso_base</parent>
       <child>wheel_RF_Link</child>
       <axis>
@@ -1866,7 +1866,7 @@
       </axis>
     </joint>
     <joint name="wheel_LF_Joint" type="continuous">
-      <pose relative_to="astribot_torso_base">0.21634675 0.21634675 -0.015 -2.35619 -1.5708 0</pose>
+      <pose relative_to="astribot_torso_base">0.21634675 0.21634675 0.02 -2.35619 -1.5708 0</pose>
       <parent>astribot_torso_base</parent>
       <child>wheel_LF_Link</child>
       <axis>
@@ -1878,7 +1878,7 @@
       </axis>
     </joint>
     <joint name="wheel_RR_Joint" type="continuous">
-      <pose relative_to="astribot_torso_base">-0.21634675 -0.21134675 -0.015 0.785398 -1.5708 0</pose>
+      <pose relative_to="astribot_torso_base">-0.21634675 -0.21134675 0.02 0.785398 -1.5708 0</pose>
       <parent>astribot_torso_base</parent>
       <child>wheel_RR_Link</child>
       <axis>
@@ -1890,7 +1890,7 @@
       </axis>
     </joint>
     <joint name="wheel_LR_Joint" type="continuous">
-      <pose relative_to="astribot_torso_base">-0.21634675 0.21134675 -0.015 -0.785398 -1.5708 0</pose>
+      <pose relative_to="astribot_torso_base">-0.21634675 0.21134675 0.02 -0.785398 -1.5708 0</pose>
       <parent>astribot_torso_base</parent>
       <child>wheel_LR_Link</child>
       <axis>
